@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIET Campus Bookshop</title>
+    
+    <link rel="stylesheet" href="Book.css">
+</head>
+<body>
+
+    
+    <header class="shop-header">
+        <h1>KIET Campus Bookshop</h1>
+        <p>First-Year Engineering Textbooks &amp; Reference Guides</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="books-section">
+            <h2>Available Books</h2>
+            
+            <div id="book-list" class="book-grid"></div>
+        </section>
+
+       
+        <section class="cart-section">
+            <h2>Your Shopping Cart</h2>
+            
+            
+            <table id="cart-table">
+                <thead>
+                    <tr>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Price (₹)</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-body">
+                    
+                </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <p><strong>Total Price: ₹<span id="total-price">0</span></strong></p>
+                <button type="button" class="btn-clear" onclick="clearCart()">Clear Cart</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KIET Campus Bookshop</p>
+    </footer>
+    
+    <script src="Book.js"></script>
+</body>
+</html>
